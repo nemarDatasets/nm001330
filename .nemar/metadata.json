@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Open access dataset integrating behavioral and electrophysiological measures for syllable and phonemes processing in Chinese spoken word production",
+  "description": "This dataset provides continuous 64-channel EEG and EOG recordings from 87 right-handed native Mandarin-speaking adults performing overt Chinese spoken word production. Data come from four independent experiments (two masked priming, two picture-word interference) targeting syllable and phoneme processing. Raw Neuroscan recordings were converted to BIDS-formatted BrainVision files, with demographics and condition markers drawn from the accompanying behavioral data.",
+  "methods_description": "EEG was recorded at 500 Hz with a 64-channel Electro-Cap and Neuroscan SynAmps2 amplifier (left mastoid online reference, 0.05-70 Hz bandpass, 50 Hz notch), together with horizontal and vertical EOG. Participants performed overt spoken word production in masked priming and picture-word interference tasks. Raw .cnt files were converted to BrainVision IEEE_FLOAT_32 format.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Qingfang Zhang": {
       "orcid": "0000-0002-8444-5669"
@@ -9,6 +14,32 @@
       "orcid": "0000-0001-7123-8911"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "electrooculography"
+    },
+    {
+      "term": "spoken word production"
+    },
+    {
+      "term": "Mandarin Chinese"
+    },
+    {
+      "term": "phonological processing"
+    },
+    {
+      "term": "syllable"
+    },
+    {
+      "term": "masked priming"
+    },
+    {
+      "term": "picture-word interference"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/OSF.IO/NMKE5",
@@ -31,14 +62,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Open access dataset integrating behavioral and electrophysiological measures for syllable and phonemes processing in Chinese spoken word production",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "22.43 GB (176 files)"
   ],
@@ -49,32 +77,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "This dataset contains continuous 64-channel scalp EEG and EOG recordings from 87 native Mandarin-speaking adults performing overt Chinese spoken word production across four independent experiments. The experiments used masked priming and picture-word interference paradigms to probe syllable and phoneme processing. The data were converted from raw Neuroscan .cnt files to BIDS-EEG (BrainVision format) together with demographics and condition mappings.",
-  "methods_description": "EEG was recorded at 500 Hz with a 64-channel Electro-Cap elastic cap and Neuroscan 4.3 SynAmps2 amplifier, with a left mastoid (M1) online reference, a 0.05-70 Hz hardware bandpass and a 50 Hz notch filter. Horizontal and vertical EOG were also recorded. Participants performed overt Chinese spoken word production in four independent experiments (two masked priming, two picture-word interference).",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "electrooculography"
-    },
-    {
-      "term": "speech production"
-    },
-    {
-      "term": "Mandarin Chinese"
-    },
-    {
-      "term": "phonology"
-    },
-    {
-      "term": "syllable"
-    },
-    {
-      "term": "picture-word interference"
-    }
-  ],
-  "source_hash": "9f8d472a1cf3eef5d97b05e48fdc55af2b575c39e1eee26a583af40ae41702ba"
+  "source_hash": "47f62183fb7e23e783f8599b3f8ef21908b8bbb67b9e25a05437bbf961437f41"
 }
