@@ -1,0 +1,80 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Qingfang Zhang": {
+      "orcid": "0000-0002-8444-5669"
+    },
+    "Chenghui Tan": {
+      "orcid": "0000-0001-7123-8911"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/OSF.IO/NMKE5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-025-05671-9",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001330",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001330",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Open access dataset integrating behavioral and electrophysiological measures for syllable and phonemes processing in Chinese spoken word production",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "22.43 GB (176 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "This dataset contains continuous 64-channel scalp EEG and EOG recordings from 87 native Mandarin-speaking adults performing overt Chinese spoken word production across four independent experiments. The experiments used masked priming and picture-word interference paradigms to probe syllable and phoneme processing. The data were converted from raw Neuroscan .cnt files to BIDS-EEG (BrainVision format) together with demographics and condition mappings.",
+  "methods_description": "EEG was recorded at 500 Hz with a 64-channel Electro-Cap elastic cap and Neuroscan 4.3 SynAmps2 amplifier, with a left mastoid (M1) online reference, a 0.05-70 Hz hardware bandpass and a 50 Hz notch filter. Horizontal and vertical EOG were also recorded. Participants performed overt Chinese spoken word production in four independent experiments (two masked priming, two picture-word interference).",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "electrooculography"
+    },
+    {
+      "term": "speech production"
+    },
+    {
+      "term": "Mandarin Chinese"
+    },
+    {
+      "term": "phonology"
+    },
+    {
+      "term": "syllable"
+    },
+    {
+      "term": "picture-word interference"
+    }
+  ],
+  "source_hash": "9f8d472a1cf3eef5d97b05e48fdc55af2b575c39e1eee26a583af40ae41702ba"
+}
