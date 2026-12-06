@@ -1,0 +1,30 @@
+{
+  "TaskName": "maskedpriming1",
+  "TaskDescription": "Experiment 1 overt Chinese disyllabic picture naming with masked priming (2 Target Type [CV, CVN] x 3 Prime Type [CV, CVN, unrelated]; 500 ms fixation, 500 ms forward mask, 50 ms character prime, 20 ms backward mask, target picture up to 2000 ms; Tan & Zhang, Scientific Data 2025).",
+  "Manufacturer": "Neuroscan",
+  "ManufacturersModelName": "SynAmps2 (Neuroscan 4.3)",
+  "CapManufacturer": "Electro-Cap International",
+  "EEGPlacementScheme": "10-20",
+  "EEGReference": "left mastoid (M1)",
+  "SamplingFrequency": 500.0,
+  "PowerLineFrequency": 50,
+  "EEGChannelCount": 62,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": {
+    "BandpassFilter": {
+      "LowCutoffHz": 0.05,
+      "HighCutoffHz": 70.0
+    },
+    "NotchFilter": {
+      "FrequencyHz": 50.0
+    }
+  },
+  "SoftwareFilters": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 2090.12,
+  "InstitutionName": "Renmin University of China"
+}

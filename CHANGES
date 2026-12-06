@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS-EEG conversion of OSF doi:10.17605/OSF.IO/NMKE5 (87 unique participants across 4 Mandarin spoken-word production experiments, 87 raw 500 Hz 64-ch EEG + EOG Neuroscan .cnt recordings totaling 51.44 hours).

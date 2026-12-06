@@ -1,0 +1,93 @@
+{
+  "onset": {
+    "Description": "Event onset in seconds relative to start of recording",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Event duration in seconds",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "value": {
+    "Description": "Raw numeric trigger code stored in the Neuroscan .cnt event table",
+    "LongName": "Event marker value",
+    "Levels": {
+      "0": "not documented upstream",
+      "1": "not documented upstream",
+      "2": "not documented upstream",
+      "3": "not documented upstream",
+      "4": "not documented upstream",
+      "5": "E02_5",
+      "7": "E04_7",
+      "9": "not documented upstream",
+      "11": "not documented upstream",
+      "12": "E02_12",
+      "21": "E02_21",
+      "22": "not documented upstream",
+      "31": "E02_31",
+      "32": "E02_32",
+      "33": "not documented upstream",
+      "34": "E02_34",
+      "44": "E04_44",
+      "55": "E02_55",
+      "66": "E02_66",
+      "77": "not documented upstream",
+      "88": "E02_88",
+      "99": "not documented upstream",
+      "255": "E02_255",
+      "BAD_0": "E04_BAD_0",
+      "KeyPad Response 1": "not documented upstream",
+      "KeyPad Response 2": "not documented upstream"
+    }
+  },
+  "sample": {
+    "Description": "Event onset in integer samples (0-indexed at 500 Hz)",
+    "LongName": "Event sample"
+  },
+  "trial_type": {
+    "Description": "Experiment-prefixed event trigger code mapped against Behavior_Rawdata.csv ERP_Mark",
+    "Levels": {
+      "E01_0": "E01 E-Prime/Neuroscan hardware event marker 0 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E01_KeyPad Response 1": "E01 E-Prime/Neuroscan hardware event marker KeyPad Response 1 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E01_KeyPad Response 2": "E01 E-Prime/Neuroscan hardware event marker KeyPad Response 2 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E02_1": "E02 E-Prime/Neuroscan hardware event marker 1 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E02_11": "E02 target picture onset condition 'syllable-related' (ERP_Mark 11 in Behavior_Rawdata.csv)",
+      "E02_12": "E02 target picture onset condition 'syllable-unrelated' (ERP_Mark 12 in Behavior_Rawdata.csv)",
+      "E02_2": "E02 E-Prime/Neuroscan hardware event marker 2 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E02_21": "E02 target picture onset condition 'phoneme-related' (ERP_Mark 21 in Behavior_Rawdata.csv)",
+      "E02_22": "E02 target picture onset condition 'phoneme-unrelated' (ERP_Mark 22 in Behavior_Rawdata.csv)",
+      "E02_255": "E02 E-Prime/Neuroscan hardware event marker 255 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E02_3": "E02 E-Prime/Neuroscan hardware event marker 3 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E02_31": "E02 E-Prime/Neuroscan hardware event marker 31 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E02_32": "E02 E-Prime/Neuroscan hardware event marker 32 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E02_33": "E02 E-Prime/Neuroscan hardware event marker 33 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E02_34": "E02 E-Prime/Neuroscan hardware event marker 34 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E02_4": "E02 E-Prime/Neuroscan hardware event marker 4 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E02_5": "E02 E-Prime/Neuroscan hardware event marker 5 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E02_55": "E02 E-Prime/Neuroscan hardware event marker 55 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E02_66": "E02 E-Prime/Neuroscan hardware event marker 66 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E02_77": "E02 E-Prime/Neuroscan hardware event marker 77 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E02_88": "E02 E-Prime/Neuroscan hardware event marker 88 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E02_9": "E02 E-Prime/Neuroscan hardware event marker 9 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E02_99": "E02 E-Prime/Neuroscan hardware event marker 99 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E03_0": "E03 E-Prime/Neuroscan hardware event marker 0 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E03_KeyPad Response 1": "E03 E-Prime/Neuroscan hardware event marker KeyPad Response 1 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E03_KeyPad Response 2": "E03 E-Prime/Neuroscan hardware event marker KeyPad Response 2 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E04_1": "E04 target picture onset condition 'syllable-related' (ERP_Mark 1 in Behavior_Rawdata.csv)",
+      "E04_11": "E04 E-Prime/Neuroscan hardware event marker 11 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E04_2": "E04 target picture onset condition 'body-related' (ERP_Mark 2 in Behavior_Rawdata.csv)",
+      "E04_22": "E04 E-Prime/Neuroscan hardware event marker 22 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E04_3": "E04 E-Prime/Neuroscan hardware event marker 3 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E04_33": "E04 E-Prime/Neuroscan hardware event marker 33 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E04_4": "E04 target picture onset condition 'unrelated' (ERP_Mark 4 in Behavior_Rawdata.csv)",
+      "E04_44": "E04 E-Prime/Neuroscan hardware event marker 44 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E04_7": "E04 target picture onset condition 'Filler' (ERP_Mark 7 in Behavior_Rawdata.csv)",
+      "E04_77": "E04 E-Prime/Neuroscan hardware event marker 77 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E04_9": "E04 E-Prime/Neuroscan hardware event marker 9 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E04_99": "E04 E-Prime/Neuroscan hardware event marker 99 (trial boundary, response/voice-key, or practice/filler trigger)",
+      "E04_BAD_0": "E04 E-Prime/Neuroscan hardware event marker BAD_0 (trial boundary, response/voice-key, or practice/filler trigger)"
+    },
+    "LongName": "Event category"
+  }
+}

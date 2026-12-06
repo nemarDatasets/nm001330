@@ -1,0 +1,28 @@
+{
+  "age": {
+    "Description": "Age of the participant at the time of EEG acquisition",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Biological sex of the participant",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "handedness": {
+    "Description": "Dominant hand of the participant",
+    "Levels": {
+      "R": "Right-handed"
+    }
+  },
+  "experiment": {
+    "Description": "Independent spoken-word production experiment cohort (all 87 participants were unique to a single experiment; Tan & Zhang, 2025, Table 1)",
+    "Levels": {
+      "E01": "Experiment 1: Disyllabic masked priming picture naming (N=27)",
+      "E02": "Experiment 2: Disyllabic masked priming picture naming (N=23)",
+      "E03": "Experiment 3: Monosyllabic picture-word interference naming (N=19)",
+      "E04": "Experiment 4: Monosyllabic picture-word interference naming (N=18)"
+    }
+  }
+}

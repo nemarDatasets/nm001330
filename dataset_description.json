@@ -1,0 +1,30 @@
+{
+  "Name": "Open access dataset integrating behavioral and electrophysiological measures for syllable and phonemes processing in Chinese spoken word production",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Qingfang Zhang",
+    "Chenghui Tan"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "Before the experiment, each participant provided written informed consent for data collection, sharing, and open publication. The Institutional Ethics Committee of the Chinese Academy of Sciences and Renmin University of China approved all experimental procedures (No. 24-057)."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/nmke5/",
+      "DOI": "10.17605/OSF.IO/NMKE5"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-025-05671-9"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework Neuroscan CNT to BrainVision BIDS-EEG converter",
+      "Description": "Converted all 87 raw 500 Hz Neuroscan 4.3 .cnt recordings from OSF 10.17605/OSF.IO/NMKE5 into de-identified IEEE_FLOAT_32 BrainVision BIDS-EEG with Behavior_Rawdata.csv demographics and ERP_Mark condition definitions."
+    }
+  ]
+}
