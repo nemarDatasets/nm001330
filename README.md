@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001330-blue)](https://doi.org/10.82901/nemar.nm001330)
+
 # Open access dataset integrating behavioral and electrophysiological measures for syllable and phonemes processing in Chinese spoken word production
 
 ## Overview
