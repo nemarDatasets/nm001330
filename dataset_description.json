@@ -26,5 +26,6 @@
       "Name": "nemar-digestion-framework Neuroscan CNT to BrainVision BIDS-EEG converter",
       "Description": "Converted all 87 raw 500 Hz Neuroscan 4.3 .cnt recordings from OSF 10.17605/OSF.IO/NMKE5 into de-identified IEEE_FLOAT_32 BrainVision BIDS-EEG with Behavior_Rawdata.csv demographics and ERP_Mark condition definitions."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001330"
 }
